@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img">
   <title>Pi System Monitor icon</title>
   <path fill="#08090c" d="M0 0H96V96H0Z"/>
-  <path fill="#8addff" fill-rule="evenodd" d="M24 24L48 24L48 64L56 64L56 32L64 32L64 72L40 72L40 32L32 32L32 72L16 72L16 64L24 64Z"/>
-  <path fill="#ccfc5c" fill-rule="evenodd" d="M56 24L80 24L80 32L56 32Z"/>
+  <path fill="#8addff" fill-rule="evenodd" d="M48 24L56 24L56 72L64 72L64 56L80 56L80 64L72 64L72 80L48 80ZM32 24L40 24L40 64L16 64L16 56L32 56Z"/>
+  <path fill="#ccfc5c" fill-rule="evenodd" d="M32 16L56 16L56 24L32 24Z"/>
 </svg>
