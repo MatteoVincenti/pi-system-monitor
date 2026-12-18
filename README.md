@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="art/logo.svg">
-    <img src="art/logo-light.svg" alt="Pi System Monitor" width="420">
-  </picture>
+  <img src="art/logo-card.svg" alt="Pi System Monitor" width="488">
 </p>
 
 # Introduction
