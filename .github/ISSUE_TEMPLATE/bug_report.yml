@@ -1,0 +1,68 @@
+name: Bug report
+description: The stack does not start, or it shows wrong or missing data.
+title: "fix: "
+labels: ["bug"]
+body:
+  - type: input
+    id: machine
+    attributes:
+      label: Machine
+      description: The model and the operating system.
+      placeholder: Raspberry Pi 5, Raspberry Pi OS 64-bit
+    validations:
+      required: true
+  - type: input
+    id: docker
+    attributes:
+      label: Docker
+      description: The output of `docker --version` and `docker compose version`.
+      placeholder: Docker 29.1.0, Compose v5.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: service
+    attributes:
+      label: Service
+      options:
+        - The whole stack
+        - Telegraf
+        - InfluxDB
+        - Prometheus
+        - Loki or Alloy
+        - Grafana
+        - Homarr, Portainer or Watchtower
+        - A script
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The exact commands, and the settings of `.env` that you changed. Leave out their secret values.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: The output of `docker compose logs SERVICE`. Check it for passwords and tokens first.
+      render: text
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I searched the existing issues.
+          required: true
+        - label: This is not a vulnerability. Those are reported in private.
+          required: true
+        - label: The text holds no passwords, tokens or private addresses.
+          required: true
