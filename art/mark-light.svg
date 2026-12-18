@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
   <title>Pi System Monitor mark, for light backgrounds</title>
-  <path fill="#08090c" fill-rule="evenodd" d="M16 0L40 0L40 56L48 56L48 40L64 40L64 48L56 48L56 64L32 64L32 8L24 8L24 48L0 48L0 40L16 40Z"/>
+  <path fill="#2fb4ee" fill-rule="evenodd" d="M32 8L40 8L40 56L48 56L48 40L64 40L64 48L56 48L56 64L32 64ZM16 8L24 8L24 48L0 48L0 40L16 40Z"/>
+  <path fill="#a6e000" fill-rule="evenodd" d="M16 0L40 0L40 8L16 8Z"/>
 </svg>
