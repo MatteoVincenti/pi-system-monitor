@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/logo.svg">
+    <img src="art/logo-light.svg" alt="Pi System Monitor" width="420">
+  </picture>
+</p>
+
 # Introduction
 
 This repository provides the instructions and files necessary to set up a comprehensive monitoring solution for your Raspberry Pi (or Linux system) using Docker. This system leverages a powerful combination of tools:
