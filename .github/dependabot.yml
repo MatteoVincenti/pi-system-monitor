@@ -1,0 +1,20 @@
+version: 2
+updates:
+  # An image needs a version in its tag. Dependabot cannot raise `latest` or `alpine`.
+  - package-ecosystem: docker-compose
+    directory: /
+    schedule:
+      interval: monthly
+    # A new release waits 14 days before its pull request. Security updates do not wait.
+    cooldown:
+      default-days: 14
+    open-pull-requests-limit: 1
+    groups:
+      images:
+        patterns: ["*"]
+      images-security:
+        applies-to: security-updates
+        patterns: ["*"]
+    commit-message:
+      prefix: build
+      include: scope
