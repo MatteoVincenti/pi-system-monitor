@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Installation
+    url: https://github.com/MatteoVincenti/pi-system-monitor#installation-instructions
+    about: Read the installation steps before you open an issue.

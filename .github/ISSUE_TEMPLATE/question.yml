@@ -1,0 +1,17 @@
+name: Question
+description: Ask about the installation or the use of the stack.
+labels: ["question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: Do not paste passwords, tokens or private addresses.
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you already read or tried
+    validations:
+      required: true
