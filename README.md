@@ -20,6 +20,13 @@ This repository provides the instructions and files necessary to set up a compre
 
 This configuration provides a flexible and robust monitoring solution, offering both long-term data storage with InfluxDB and real-time monitoring and alerting capabilities with Prometheus, enriched by optional services for management and organization.
 
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="art/how-it-works.png">
+    <img src="art/how-it-works.gif" alt="Telegraf reads the Raspberry Pi, writes to InfluxDB and is scraped by Prometheus. Container logs and the log files read by Alloy go to Loki. Grafana reads all three." width="830">
+  </picture>
+</p>
+
 ## Prerequisites
 
 Before you begin, ensure you have the following prerequisites:
